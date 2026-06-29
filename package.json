@@ -1,0 +1,21 @@
+{
+  "name": "medical-social-media-hub",
+  "version": "0.1.0",
+  "description": "Hub de communication multi-cliniques : stratégie, génération de visuels et descriptions, validation humaine et publication sur Instagram & LinkedIn.",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "seed": "node server/seed.js",
+    "dev": "node --watch server/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "license": "UNLICENSED"
+}
